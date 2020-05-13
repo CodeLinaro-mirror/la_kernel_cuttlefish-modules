@@ -1,6 +1,6 @@
 . ${ROOT_DIR}/common/build.config.common
 . ${ROOT_DIR}/common/build.config.aarch64
-. ${ROOT_DIR}/common/build.config.gki
+. ${ROOT_DIR}/common/build.config.gki_kasan
 
 BUILD_INITRAMFS=1
 EXT_MODULES="cuttlefish-modules"
