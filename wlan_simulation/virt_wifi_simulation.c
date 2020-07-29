@@ -122,8 +122,8 @@ error:
 static int select_scan_config(void)
 {
 	int index;
-	u64 delta_time = (current_scan_trigger_time - wifi_enable_tsf) /
-			  1000000000;
+	u64 delta_time = div_u64(current_scan_trigger_time - wifi_enable_tsf,
+				 1000000000);
 
 	for (index = last_scan_config_index;
 	     index < total_configured_scan_result; index++) {
