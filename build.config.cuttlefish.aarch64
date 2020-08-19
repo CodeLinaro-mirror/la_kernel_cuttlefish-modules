@@ -13,3 +13,4 @@ POST_DEFCONFIG_CMDS="rm ${ROOT_DIR}/common/arch/arm64/configs/${DEFCONFIG}"
 FILES=""
 MAKE_GOALS="modules"
 KMI_SYMBOL_LIST=android/abi_gki_aarch64_cuttlefish
+GKI_MODULES_LIST=android/gki_aarch64_modules
